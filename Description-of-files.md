@@ -1,6 +1,26 @@
 # platform
 |File|Description|
 |-----|----------|
+|_`deployment.xml`_|Defines hosts simgrid processes live on|
+|_`lhcb_capacities.csv`_|Contains tiers (cores, name, storages) information |
+|_`platform.py`_|Generates a _`platform.xml`_ file|
+|_`platform.xml`_|Contains grid topology: hosts(cores, storages), links, routes|
+|_`Content/Tier1/*`_|File catalogues of all Tier1s and Tier0 storages|
+|_`Content/Tier2/*`_|File catalogues of all Tier2s storages|
+|_`Failures/Failure/*`_| Schedules of links break downs|
+
+# InputData
+|File|Description|
+|-----|----------|
+|_`little_jobs.yml`_|Jobs in `YAML` format. They will be enqueued in simulation|
+|_`little_data.yml`_|Contains all datasets on all storages|
+|_`SEs/*`_|Similar to _`Content/*`_|
+
+# results
+|File|Description|
+|-----|----------|
+|_`.`_|Contains jupyter notebooks with results and presentation|
+
 # src
 |File|SimGrid Processes|Functions|Description| 
 |----|------------|----------|-------|
@@ -24,3 +44,8 @@
 |_tracer_link.cpp_||`tracer_traffic`|
 |_tracer_storage.cpp_|`tracer_storage`| `cumulative_input_per_site`, `cumulative_output_per_site`, `dataset_number_change`, `addDatasetAmountT`, `minusDatasetAmountT`, `dataset_number`|
 |_writeToFile.cpp_||`writeToFile`, `clearFile`, `writeAnomaly`|
+
+# simgridoutput
+|File|Description|
+|----|------------|
+|_`.`_|_`trace.csv`_, _`out.txt`_ files|
