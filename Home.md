@@ -1,6 +1,6 @@
 Welcome to the grid_simulation wiki!
 
-Below you can see schematic representation of dependencies between classes.
+Below you can see schematic representation of dependencies between functions.
 ![picture](http://i.imgur.com/R5r2ZdB.png)
 
 1. Program starts to parse `jobs.yml` and then populates job queue.
