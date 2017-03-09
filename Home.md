@@ -4,8 +4,8 @@ Below you can see schematic representation of dependencies between functions.
 ![picture](http://i.imgur.com/R5r2ZdB.png)
 
 1. Program starts to parse `jobs.yml` and then populates job queue.
-2. Due to having free cores, tier sends a `job_request` to a `scheduler()`.
-3. `Scheduler` selects (by using `matcher()`) appropriate jobs from queue.
+2. Due to having free computing capacities, tier sends a `job_request` to a `scheduler()`.
+3. `Scheduler` selects (by using `matcher()`) appropriate jobs from the queue.
 4. Then it sends a `job batch` back to tier. `executor_launcher` starts processes which will execute jobs from job_batch from scheduler.
 
 5.Executor stage
